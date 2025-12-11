@@ -10,13 +10,13 @@ I love technology, problem-solving, and understanding how things work behind the
 - **HTML5, CSS3** – building responsive layouts  
 - **JavaScript** – fundamentals + small interactive features  
 - **Python** – for scripts and cybersecurity basics  
-- Cybersecurity essentials (network basics, system security, vulnerabilities)  
+- Cybersecurity essentials (network basics, system security)  
 
 ---
 
 ## 💻 What I'm Working On
 - Small web projects (landing pages, mini apps, personal portfolio)  
-- Beginner cybersecurity practice (CTFs, basic Linux commands, problem-solving)  
+- Beginner cybersecurity practice  
 - Slowly building a strong foundation to prepare for advanced studies  
 
 ---
@@ -31,8 +31,8 @@ I love technology, problem-solving, and understanding how things work behind the
 ---
 
 ## 🔧 Tools & Technologies
-- **Languages:** HTML, CSS, JavaScript (learning), Python  
-- **Tools:** Git, GitHub, VS Code, Linux basics  
+- **Languages:** HTML, CSS, JavaScript, Python  (learning all of them yet)
+- **Tools:**  VS Code  
 - **Learning next:** React, Bash, Tailwind, cybersecurity labs  
 
 ---
